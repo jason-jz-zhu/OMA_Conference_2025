@@ -1,0 +1,9 @@
+timestamp,question,sql,success
+2025-10-26 10:01:05,What is the total revenue?,SELECT SUM(revenue) AS total_revenue FROM sales_data,True
+2025-10-26 10:01:20,Revenue by product,"SELECT product, SUM(revenue) AS total_revenue FROM sales_data GROUP BY product ORDER BY total_revenue DESC",True
+2025-10-26 10:01:30,Revenue by product,"SELECT product, SUM(revenue) AS total_revenue FROM sales_data GROUP BY product ORDER BY total_revenue DESC",True
+2025-10-26 10:01:31,Revenue by product,"SELECT product, SUM(revenue) AS total_revenue FROM sales_data GROUP BY product ORDER BY total_revenue DESC",True
+2025-10-26 10:11:27,What is the total revenue?,SELECT SUM(revenue) AS total_revenue FROM sales_data,True
+2025-10-26 10:11:47,Revenue by product,"SELECT product, SUM(revenue) AS total_revenue FROM sales_data GROUP BY product ORDER BY total_revenue DESC",True
+2025-10-26 10:12:09,Top 5 products,"SELECT product, SUM(revenue) AS total_revenue FROM sales_data GROUP BY product ORDER BY total_revenue DESC LIMIT 5",True
+2025-10-26 10:12:22,Sales in North region,SELECT * FROM sales_data LIMIT 10,True

@@ -1,0 +1,5 @@
+timestamp,question,sql,success,error
+2025-10-26 09:40:08,What is the total revenue by region?,"SELECT region, SUM(revenue) as total_revenue FROM sales_data GROUP BY region",True,
+2025-10-26 09:40:13,Show me the top 5 products by revenue,SELECT * FROM sales_data ORDER BY total_revenue DESC LIMIT 5,False,Query execution error: Execution failed on sql 'SELECT * FROM sales_data ORDER BY total_revenue DESC LIMIT 5': no such column: total_revenue
+2025-10-26 09:40:19,What are the sales trends over time?,"SELECT date, SUM(revenue) as total_revenue FROM sales_data GROUP BY date ORDER BY date",True,
+2025-10-26 09:40:23,What are the sales trends over time?,"SELECT date, SUM(revenue) as total_revenue FROM sales_data GROUP BY date ORDER BY date",True,

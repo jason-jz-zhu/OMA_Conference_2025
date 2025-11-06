@@ -1,0 +1,5 @@
+streamlit==1.31.0
+pandas==2.2.0
+sqlalchemy==2.0.25
+python-dotenv==1.0.1
+altair==5.2.0
